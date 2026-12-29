@@ -1,0 +1,14 @@
+{
+  "name": "marcia-confeccoes",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Loja Marcia Confecções - frontend estático + funções Netlify + Neon Postgres",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo \"Static site - no build step\""
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
